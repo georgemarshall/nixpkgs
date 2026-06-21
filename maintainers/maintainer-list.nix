@@ -9778,6 +9778,12 @@
     githubId = 1685403;
     keys = [ { fingerprint = "4FBA 930D 314A 0321 5E2C  DB0A 8312 C8CA C1BA C289"; } ];
   };
+  georgemarshall = {
+    name = "George Marshall";
+    github = "georgemarshall";
+    githubId = 132688;
+    email = "george@georgemarshall.name";
+  };
   georgesalkhouri = {
     name = "Georges Alkhouri";
     email = "incense.stitch_0w@icloud.com";
